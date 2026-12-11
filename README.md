@@ -4,9 +4,13 @@ A team-built anti-fraud prototype connecting multimodal input, risk assessment, 
 
 ## My contribution — Changbin Wang
 
-My implementation work focused on the web user interface and administration interface. I organized risk levels, evidence, and recommended actions into detection reports; implemented follow-up questions carrying detection context and guardian-alert configuration; and developed administration flows for knowledge maintenance, evaluation, and feedback handling. The backend and mini-program are included as part of the team project.
+As team lead of this four-person project (*National Third Prize, China University Student Service Outsourcing Innovation and Entrepreneurship Competition*), I owned the overall system architecture, cross-module interface contracts, and end-to-end integration across the frontend, backend, and modeling tracks.
 
-For a quick code walkthrough, see [detection](web/src/views/DetectView.vue), [follow-up questions](web/src/views/FollowupView.vue), [guardian configuration](web/src/views/GuardianView.vue), and [feedback administration](web/src/views/AdminFeedbackView.vue).
+- **Modeling & Retrieval**: Fine-tuned `Qwen2.5-7B-Instruct` with LoRA and DPO on 2,103 preference pairs (raising internal detection accuracy from 78% to 93%) and integrated a regularly updated RAG fraud-case repository (note: private model weights and training datasets are excluded from this public repository).
+- **Risk-Tiered Guardian Intervention**: Designed and implemented the coordinated alert mechanism triggering dual-tier notifications for both the user and their designated guardian based on assessed risk level.
+- **Web User & Administration Interfaces**: Implemented the Vue + TypeScript web user flows and admin console—organizing risk levels, evidence, and recommended actions into structured detection reports, context-carrying AI follow-up questions, guardian-alert configuration, and administration workflows for knowledge maintenance, evaluation, and feedback handling.
+
+For a quick code walkthrough, see [detection](web/src/views/DetectView.vue), [follow-up questions](web/src/views/FollowupView.vue), [guardian configuration](web/src/views/GuardianView.vue), [feedback administration](web/src/views/AdminFeedbackView.vue), [decision engine](backend/module02_decision_engine.py), and [intervention logic](backend/module03_intervention.py).
 
 ## Workflow
 
